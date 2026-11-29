@@ -1,13 +1,13 @@
 -- SPDX-FileCopyrightText: 2026 CoreTensor Inc.
 -- SPDX-License-Identifier: CERN-OHL-P-2.0
 --
--- G6 AXI4-Lite Bus Package
+-- CoreTensor AXI4-Lite Bus Package
 -- VHDL-2008
 --
 -- Type definitions for AXI4-Lite MMIO interface.
 -- Used for peripheral access: 0x8000_0000 - 0xFFFF_FFFF
 --
--- Memory map per g6_root_complex_design.md:
+-- Example memory map (the i686 SoC in the soc repository; see its docs):
 --   0x8000_0000 - 0x8FFF_FFFF: PCIe MMIO (device BARs)
 --   0x9000_0000 - 0x900F_FFFF: PCIe ECAM (config space)
 --   0xA000_0000 - 0xA000_FFFF: Root Complex Control
