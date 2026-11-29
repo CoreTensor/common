@@ -78,6 +78,10 @@ Simulation (GHDL) only in this repository. The blocks are also synthesized
 for FPGA as part of the consuming cores' ECP5 builds. None of this is
 silicon-validated.
 
+## Roadmap
+
+Planned work: [ROADMAP.md](ROADMAP.md).
+
 ## License
 
 Copyright 2026 CoreTensor Inc.
